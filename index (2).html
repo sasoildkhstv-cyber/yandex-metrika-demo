@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Путешествия по России — Открой новые маршруты</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrapper">
+      <a href="#hero" class="logo">TravelGuide</a>
+      <nav class="nav" id="nav-menu">
+        <a href="#hero" class="nav-link">Главная</a>
+        <a href="#routes" class="nav-link">Маршруты</a>
+        <a href="#about" class="nav-link">О проекте</a>
+        <a href="#contact" class="nav-link">Заявка</a>
+      </nav>
+      <button class="burger" id="burger-btn" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-content">
+        <h1>Путешествуй с комфортом</h1>
+        <p>Подборка лучших авторских маршрутов по живописным местам страны.</p>
+        <div class="hero-actions">
+          <a href="#routes" class="btn btn-primary">Выбрать маршрут</a>
+          <button class="btn btn-secondary" id="random-route-btn">Случайное направление</button>
+        </div>
+        <p class="random-result" id="random-result"></p>
+      </div>
+    </section>
+
+    <section class="routes section" id="routes">
+      <div class="container">
+        <h2 class="section-title">Популярные направления</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <img src="./images/altai.jpg" alt="Горы Алтая" class="card-img" data-fallback="Алтай">
+            <div class="card-body">
+              <h3>Горный Алтай</h3>
+              <p>Бирюзовая Катунь, перевал Кату-Ярык и треккинг к подножию Белухи.</p>
+              <div class="card-footer">
+                <span class="price">от 35 000 ₽</span>
+                <button class="btn btn-small book-btn" data-place="Горный Алтай">Забронировать</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="./images/baikal.jpg" alt="Озеро Байкал" class="card-img" data-fallback="Байкал">
+            <div class="card-body">
+              <h3>Озеро Байкал</h3>
+              <p>Остров Ольхон, прозрачный лёд зимой или каякинг по бухтам летом.</p>
+              <div class="card-footer">
+                <span class="price">от 42 000 ₽</span>
+                <button class="btn btn-small book-btn" data-place="Озеро Байкал">Забронировать</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="./images/karelia.jpg" alt="Природа Карелии" class="card-img" data-fallback="Карелия">
+            <div class="card-body">
+              <h3>Карелия и Ладога</h3>
+              <p>Горный парк Рускеала, водопады и прогулки на катере по ладожским шхерам.</p>
+              <div class="card-footer">
+                <span class="price">от 24 000 ₽</span>
+                <button class="btn btn-small book-btn" data-place="Карелия и Ладога">Забронировать</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-box">
+        <h2>Почему выбирают нас</h2>
+        <p>Мы продумываем логистику, жильё и экскурсии заранее, чтобы вы наслаждались отдыхом без лишних забот.</p>
+        <button class="btn btn-primary" id="theme-toggle">Переключить тему оформления</button>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Оставить заявку на тур</h2>
+        <form class="contact-form" id="booking-form">
+          <input type="text" id="user-name" placeholder="Ваше имя" required>
+          <input type="text" id="selected-place" placeholder="Выбранное направление" required>
+          <button type="submit" class="btn btn-primary">Отправить заявку</button>
+        </form>
+        <p class="form-status" id="form-status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 TravelGuide. Учебный проект для GitHub Pages и Яндекс Метрики.</p>
+    </div>
+  </footer>
+</body>
+</html>
